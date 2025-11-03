@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal but professional color palette for TalentFlow */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 207 74% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 207 74% 38%;
+    --secondary: 122 39% 49%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 240 4% 35%;
+
+    /* Accent (from #009688) */
+    --accent: 174 100% 29%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status colors */
+    --success: 123 46% 34%; /* from #2E7D32 */
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 45 100% 51%; /* from #FFC107 */
+    --warning-foreground: 0 0% 100%;
+    
+    --destructive: 0 65% 51%; /* from #D32F2F */
+    --destructive-foreground: 0 0% 100%;
+    
+    --info: 207 74% 42%; /* align info to primary */
+    --info-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 207 74% 42%;
+
+    --radius: 0.75rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(207 74% 42%) 0%, hsl(174 100% 29%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(123 46% 34%) 0%, hsl(122 39% 49%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(222 47% 11% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(222 47% 11% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(222 47% 11% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(222 47% 11% / 0.1);
+    
+    /* Transitions */
+    --transition-base: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 0 0% 98%;
+
+    --card: 222 40% 13%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 222 40% 13%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 207 74% 52%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 207 74% 48%;
+
+    --secondary: 122 25% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 174 70% 30%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 123 46% 34%;
+    --warning: 45 100% 51%;
+    --destructive: 0 65% 51%;
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 207 74% 42%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
